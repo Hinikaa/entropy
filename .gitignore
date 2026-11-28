@@ -1,2 +1,7 @@
 entropy
+test_entropy
 *.o
+*.d
+*.out
+tests/*.o
+tests/*.d
